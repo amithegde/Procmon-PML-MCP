@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "allow": [
+      "Bash(powershell -Command:*)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet test:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(claude mcp:*)"
+    ]
+  },
+  "plansDirectory": "./claude-plans/"
+}
